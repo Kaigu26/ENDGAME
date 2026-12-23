@@ -1,0 +1,7 @@
+.demo{background:#0b3737;color:#edf9f5;font-size:14px;line-height:1.45}
+.demo .wrap,.demo .wrap div{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.demo .wrap{padding-block:4px}
+.demo b{color:#ffdc98}
+.demo a,.demo button{font-size:14px;color:inherit;text-decoration:underline;text-underline-offset:4px;white-space:nowrap;font-weight:500}
+.demo button{background:none;padding:0}
+@media(max-width:700px){.demo .wrap{display:block;text-align:center;padding-top:9px}.demo .wrap div{justify-content:center}.demo button{min-height:36px}}

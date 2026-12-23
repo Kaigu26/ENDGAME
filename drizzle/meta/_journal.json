@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797871538519,
+      "tag": "0000_burly_hobgoblin",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797872650424,
+      "tag": "0001_wet_menace",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797873454898,
+      "tag": "0002_lowly_red_shift",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1797876879562,
+      "tag": "0003_productive_hobgoblin",
+      "breakpoints": true
+    }
+  ]
+}
